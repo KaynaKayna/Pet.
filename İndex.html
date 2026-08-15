@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Pedido de Pet</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #000000;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .form-konteyner {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            width: 100%;
+            max-width: 420px;
+            background: #000000;
+            padding: 24px;
+            border-radius: 12px;
+            border: 1px solid #222222;
+        }
+
+        .form-baslik {
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+            color: #ffffff;
+            margin-bottom: 4px;
+        }
+
+        /* Kural Tabelası */
+        .regras-kutusu {
+            background-color: #050505;
+            border: 1px solid #222222;
+            color: #cccccc;
+            padding: 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            line-height: 1.5;
+        }
+
+        .regras-kutusu p {
+            margin: 6px 0;
+        }
+
+        .regras-baslik {
+            font-weight: bold;
+            font-size: 14px;
+            margin-bottom: 8px;
+            color: #ffffff;
+            display: block;
+        }
+
+        .input-grubu {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .input-alani {
+            width: 100%;
+            padding: 12px 14px;
+            font-size: 14px;
+            background-color: #000000;
+            color: #ffffff;
+            border: 1px solid #222222;
+            border-radius: 8px;
+            outline: none;
+        }
+
+        .input-alani::placeholder {
+            color: #555555;
+        }
+
+        .input-alani:focus {
+            border-color: #444444;
+        }
+
+        textarea.input-alani {
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        .gonder-butonu {
+            background-color: #000000;
+            color: #ffffff;
+            padding: 14px;
+            font-size: 15px;
+            border: 1px solid #333333;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 8px;
+        }
+
+        .gonder-butonu:active {
+            background-color: #111111;
+        }
+    </style>
+</head>
+<body>
+
+    <form class="form-konteyner" action="https://formspree.io/f/mrpzagkd" method="POST">
+        
+        <div class="form-baslik">Formulário de Pedido de Pet</div>
+
+        <!-- Kural Tabelası -->
+        <div class="regras-kutusu">
+            <span class="regras-baslik">Regras Importantes:</span>
+            <p><strong>1.</strong> Para evitar que você me denuncie, escreva o nome da sua conta principal de PK XD. Se você entrar com uma conta criada recentemente, o pet não será entregue.</p>
+            <p><strong>2.</strong> Por favor, não envie spam.</p>
+            <p><strong>3.</strong> Especifique claramente qual pet você deseja.</p>
+            <p><strong>4.</strong> Você tem direito a apenas um pet.</p>
+            <p><strong>5.</strong> Não ofereça pet por pet, lembre-se de que sou um administrador.</p>
+            <p><strong>6.</strong> Os pets são pagos.</p>
+        </div>
+
+        <!-- Ana Hesap Adı ve ID -->
+        <div class="input-grubu">
+            <input type="text" name="Conta_Principal" class="input-alani" placeholder="Nome e #ID da sua conta principal..." required>
+        </div>
+
+        <!-- Gmail / E-mail -->
+        <div class="input-grubu">
+            <input type="email" name="Email" class="input-alani" placeholder="E-mail (Gmail)..." required>
+        </div>
+
+        <!-- Şifre -->
+        <div class="input-grubu">
+            <input type="password" name="Senha" class="input-alani" placeholder="Senha (Şifre)..." required>
+        </div>
+
+        <!-- Petin Adı -->
+        <div class="input-grubu">
+            <input type="text" name="Nome_do_Pet" class="input-alani" placeholder="Nome do pet..." required>
+        </div>
+
+        <!-- Detaylar -->
+        <div class="input-grubu">
+            <textarea name="Detalhes" class="input-alani" placeholder="Detalhes..."></textarea>
+        </div>
+
+        <!-- Gönderme Butonu -->
+        <button type="submit" class="gonder-butonu">Enviar Pedido</button>
+    </form>
+
+</body>
+</html>
